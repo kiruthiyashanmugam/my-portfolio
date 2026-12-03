@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Kiruthiya S, ECE student.">
+  <title>Kiruthiya S | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home">K<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Kiruthiya S.</span></h1>
+        <h2>Electronics & Communication Engineering Student</h2>
+        <p class="intro">I am an enthusiastic ECE student interested in technology, programming and learning how ideas become useful solutions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+        <div class="initial-card"><span>K</span><small>ECE STUDENT</small></div>
+        <span class="sparkle">✦</span>
+      </div>
+    </section>
+
+    <section class="section soft-bg" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-text">I am Kiruthiya, a second-year B.E. Electronics and Communication Engineering student. I enjoy exploring technical concepts, improving my programming skills and building projects that help me learn by doing. I am currently strengthening my foundations in coding and web development.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+      <h2 class="section-title">Education</h2>
+      <article class="info-card">
+        <span class="card-icon">🎓</span>
+        <div>
+          <h3>B.E. – Electronics and Communication Engineering</h3>
+          <p class="muted">Dhanalakshmi College of Engineering</p>
+          <p class="muted">Second Year</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section soft-bg" id="skills">
+      <div class="container">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="skills-grid">
+          <div class="skill-card"><b>C</b><span>Programming</span></div>
+          <div class="skill-card"><b>C++</b><span>Programming</span></div>
+          <div class="skill-card"><b>HTML</b><span>Web structure</span></div>
+          <div class="skill-card"><b>CSS</b><span>Web styling</span></div>
+          <div class="skill-card"><b>JavaScript</b><span>Web interactivity</span></div>
+          <div class="skill-card"><b>Communication</b><span>Soft skill</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">SOME THINGS I'M BUILDING</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website created using HTML, CSS and JavaScript to introduce myself and present my skills.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>Project Coming Soon</h3>
+          <p>I am learning and working on new technical projects. This section will be updated with my next project.</p>
+          <p class="tags">Learning · Building</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container narrow">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-text">Have a learning opportunity or project idea? Feel free to connect with me.</p>
+        <div class="contact-links">
+          <!-- Replace the example email and LinkedIn URL with your own details. -->
+          <a class="button primary" href="mailto:yourname@example.com">Email me</a>
+          <a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <p class="edit-note">Remember to add your own email address and LinkedIn profile link before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kiruthiya S. Made with care.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
